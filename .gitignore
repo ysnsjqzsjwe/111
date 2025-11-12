@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+*.obj
+*.lst
+*.map
+*.hex
+*.bin
+*.log
+*.out
+
+# Vendor / tool output directories
+build/
+output/
